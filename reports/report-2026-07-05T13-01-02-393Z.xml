@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<directoryReport>
+  <files>599</files>
+  <directories>92</directories>
+  <totalSize>60112776</totalSize>
+  <extensions>
+    <extension name="(no ext)" count="36" />
+    <extension name=".ts" count="268" />
+    <extension name=".md" count="37" />
+    <extension name=".js" count="107" />
+    <extension name=".json" count="55" />
+    <extension name=".mjs" count="29" />
+    <extension name=".map" count="34" />
+    <extension name=".mts" count="4" />
+    <extension name=".node" count="1" />
+    <extension name=".cjs" count="21" />
+    <extension name=".cts" count="2" />
+    <extension name=".txt" count="2" />
+    <extension name=".csv" count="1" />
+    <extension name=".xml" count="2" />
+  </extensions>
+</directoryReport>
